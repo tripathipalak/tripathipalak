@@ -6,7 +6,7 @@ I build applications that combine **strong software engineering with practical A
 
 - 🎓 Final-year B.Tech Computer Science student
 - 💻 Building full-stack applications with JavaScript and the MERN stack
-- 🤖 Developing AI-powered applications using LLMs, RAG, and LangChain
+- 🤖 Developing AI-powered applications using LLMs, RAG, LangChain and LangGraph
 - ⚙️ Exploring backend engineering, system design, and cloud infrastructure
 - 🏆 Flipkart GRiD 8.0 — National Semi-Finalist
 - 🧩 Solved 200+ Data Structures and Algorithms problems
