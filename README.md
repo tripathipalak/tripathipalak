@@ -12,6 +12,8 @@ I build applications that combine **strong software engineering with practical A
 - 🧩 Solved 200+ Data Structures and Algorithms problems
 - 📍 Lucknow, India
 
+
+
 ---
 
 ### 🛠️ Tech Stack & Tools
