@@ -1,4 +1,4 @@
-# Hey, I'm Palak Mani Tripathi! 🌷
+# Hey, I'm Palak Mani Tripathi ! 🌷
 
 ### Full-Stack Developer | Generative AI Engineer | Problem Solver
 
