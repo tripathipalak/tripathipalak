@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hello.svg" width="300" alt="A little cat coding on a pink laptop" />
+  <img src="./hello.svg" width="300" alt="Coding Cat" />
 </p>
 
 # Hey, I'm Palak Mani Tripathi ! 🌷
@@ -136,6 +136,6 @@ I'm always interested in building interesting products, collaborating on innovat
 
 <div align="center">
   <p><em>Thanks for stopping by! Keep building, keep exploring, and keep growing. 🌷</em></p>
-  <img src="./assets/bye.svg" width="245" alt="A little cat waving goodbye" />
+  <img src="./bye.svg" width="245" alt="Waving Cat" />
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=F4C2D7&height=100&section=footer" alt="" />
 </div>
