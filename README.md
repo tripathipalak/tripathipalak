@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./hello.svg" width="300" alt="Coding Cat" />
+  <img src="./hello.svg" width="300" alt="A little cat coding on a pink laptop" />
 </p>
 
 # Hey, I'm Palak Mani Tripathi ! 🌷
@@ -8,11 +8,10 @@
 
 I build applications that combine **strong software engineering with practical AI capabilities**. From designing scalable backend systems and interactive web applications to integrating LLMs, RAG pipelines, and AI-powered workflows, I enjoy turning complex ideas into working products.
 
-- 🎓 Final-year B.Tech Computer Science student at BBDITM, Lucknow · Class of 2027
+- 🎓 Final-year B.Tech Computer Science student at BBDITM, Lucknow ·
 - 💻 Building full-stack applications with JavaScript and the MERN stack
 - 🤖 Developing AI-powered applications using LLMs, RAG, LangChain and LangGraph
 - ⚙️ Exploring backend engineering, system design, and cloud infrastructure
-- 💼 Completed a full-stack internship at UptoSkills and full-stack development training at GRAStech
 - 🏆 Solve for Better Bharat Hackathon 2026 — Uttar Pradesh Winner
 - 🏆 Flipkart GRiD 8.0 — National Semi-Finalist
 - 🧩 Solved 200+ Data Structures and Algorithms problems
@@ -24,58 +23,55 @@ I build applications that combine **strong software engineering with practical A
 
 **Programming Languages**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+<img height="29" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+<img height="29" alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+<img height="29" alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 
-**Frontend**
+**Frontend Development**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+<img height="29" alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img height="29" alt="Redux" src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white" />
+<img height="29" alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+<img height="29" alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" />
+<img height="29" alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white" />
+<img height="29" alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
 
-**Backend**
+**Backend Development**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
+<img height="29" alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+<img height="29" alt="Express.js" src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
+<img height="29" alt="Firebase" src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" />
 
 **Databases**
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white)
+<img height="29" alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+<img height="29" alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+<img height="29" alt="Redis" src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+<img height="29" alt="Qdrant" src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white" />
 
-**Generative AI**
+**Generative AI & Machine Learning**
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs-412991?style=flat-square&logo=openai&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-914B76?style=flat-square)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
-![OpenRouter](https://img.shields.io/badge/OpenRouter-181717?style=flat-square&logo=openrouter&logoColor=white)
-
-**Machine Learning**
-
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+<img height="29" alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+<img height="29" alt="LangGraph" src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" />
+<img height="29" alt="LLMs" src="https://img.shields.io/badge/LLMs-412991?style=flat-square&logo=openai&logoColor=white" />
+<img height="29" alt="RAG" src="https://img.shields.io/badge/RAG-914B76?style=flat-square" />
+<img height="29" alt="Gemini" src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" />
+<img height="29" alt="OpenRouter" src="https://img.shields.io/badge/OpenRouter-181717?style=flat-square&logo=openrouter&logoColor=white" />
+<img height="29" alt="Scikit-Learn" src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
 
 **Cloud & DevOps**
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+<img height="29" alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
+<img height="29" alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
 
 **Development & Deployment Tools**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-4630EB?style=flat-square&logo=render&logoColor=white)
+<img height="29" alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+<img height="29" alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+<img height="29" alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
+<img height="29" alt="VS Code" src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+<img height="29" alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
+<img height="29" alt="Render" src="https://img.shields.io/badge/Render-4630EB?style=flat-square&logo=render&logoColor=white" />
 
 ---
 
@@ -105,9 +101,15 @@ I build applications that combine **strong software engineering with practical A
 ### 📊 GitHub at a Glance
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=tripathipalak&show_icons=true&theme=rose_pine&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tripathipalak&layout=compact&theme=rose_pine&hide_border=true" alt="Most used languages" />
-  <img width="70%" src="https://streak-stats.demolab.com?user=tripathipalak&theme=rose-pine&hide_border=true" alt="GitHub streak" />
+
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=tripathipalak&show_icons=true&theme=rose_pine&hide_border=true" />
+
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=tripathipalak&layout=compact&theme=rose_pine&hide_border=true" />
+
+  <br><br>
+
+  <img width="70%" src="https://streak-stats.demolab.com?user=tripathipalak&theme=rose-pine&hide_border=true" />
+
 </div>
 
 ---
@@ -136,6 +138,6 @@ I'm always interested in building interesting products, collaborating on innovat
 
 <div align="center">
   <p><em>Thanks for stopping by! Keep building, keep exploring, and keep growing. 🌷</em></p>
-  <img src="./bye.svg" width="245" alt="Waving Cat" />
+  <img src="./bye.svg" width="245" alt="A little cat waving goodbye" />
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=F4C2D7&height=100&section=footer" alt="" />
 </div>
